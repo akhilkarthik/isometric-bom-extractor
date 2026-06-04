@@ -1,0 +1,23 @@
+# ── NEVER commit project data (confidential drawings / catalogues / results) ──
+*.pdf
+*.xlsx
+*.xls
+*.csv
+output/
+drawing pdf/
+drawings/
+code_master*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
