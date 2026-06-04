@@ -4,7 +4,7 @@ Batch-extracts the **Bill of Materials** from piping isometric drawings (PDF) an
 optionally, validates every item code against a project **code master**, producing one
 combined Excel/CSV ready for material take-off (MTO) work.
 
-Built for EPC piping isometrics (e.g. Tecnimont-style A3 drawings) where the BOM is
+Built for EPC piping isometrics (e.g. A3 drawings) where the BOM is
 rendered as **vector graphics with no text layer**, so normal PDF text extraction
 returns nothing and OCR is required.
 
